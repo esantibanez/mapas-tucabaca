@@ -11,3 +11,10 @@ Mapa interactivo de la **deforestación 2026 en la zona de uso forestal (PLUS) d
 
 Elaborado por: Movimiento en Defensa del Valle de Tucabaca.
 Fuentes: Copernicus Sentinel-2 (ESA), Hansen/UMD, NASA FIRMS, PLUS Santa Cruz, ABT, INRA, WDPA.
+
+## Naciente Piococa · San José de Chiquitos
+
+Propuesta de protección hídrica de la naciente de la Comunidad Indígena Piococa:
+área de protección (zona de recarga) sobre la tierra fiscal RA-SS 1444/2011 y zona núcleo de 1 km.
+
+**Ver el mapa:** https://esantibanez.github.io/mapas-tucabaca/nacientes_Piococa/
